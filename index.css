@@ -1,0 +1,14 @@
+.merah {
+    color: red;
+}
+
+
+.kuning{
+    color: yellow;
+}
+
+.modegelap{
+    color:yellow;
+    background-color: black;
+transition: 0.5s;
+}
